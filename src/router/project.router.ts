@@ -1,12 +1,12 @@
 import { Router } from "express";
-import skillController from "../controllers/skill.controller";
+import projectController from "../controllers/project.controller";
 
-const skillRouter = Router();
+const projectRouter = Router();
 
-skillRouter.get("/", skillController.getAll);
-skillRouter.get("/:id", skillController.getById);
-skillRouter.post("/", skillController.create);
-skillRouter.put("/:id", skillController.update);
-skillRouter.delete("/:id", skillController.delete);
+projectRouter.get("/", projectController.getAll);
+projectRouter.get("/:id", projectController.getById);
+projectRouter.post("/", projectController.create);
+projectRouter.put("/:id", projectController.update);
+projectRouter.delete("/:id", projectController.delete);
 
-export default skillRouter;
+export default projectRouter;
