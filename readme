@@ -1,0 +1,17 @@
+Responsabilidad de cada capa
+
+    Controller
+
+Su responsabilidad principal es manejar la comunicación con el cliente (HTTP).
+Recibe la petición, llama al servicio y devuelve la respuesta adecuada.
+Aquí es correcto poner mensajes de respuesta, códigos HTTP y manejar errores de manera que el cliente los reciba de forma clara.
+
+    Service
+
+Se encarga de la lógica de negocio: validaciones, reglas, transformaciones de datos, llamadas al repositorio.
+No debería preocuparse por cómo se comunica con el cliente (HTTP), solo por devolver resultados o lanzar errores.
+
+    Repository
+
+Solo interactúa con la base de datos (CRUD).
+No tiene lógica de negocio ni mensajes HTTP.
